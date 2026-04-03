@@ -1,0 +1,47 @@
+services:
+  - type: web
+    name: honeyshield-backend
+    env: python
+    plan: free
+    pythonVersion: "3.11"
+    
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    
+    healthCheckPath: /health
+    healthCheckInterval: 60
+    
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.11"
+      - key: LOG_LEVEL
+        value: INFO
+      - key: AUTH_ADMIN_USERNAME
+        value: admin
+      - key: AUTH_SEED_DEMO_USERS
+        value: "true"
+      - key: AUTH_VIEWER_USERNAME
+        value: viewer
+      - key: AUTH_VIEWER_PASSWORD
+        value: viewer123
+      - key: AUTH_ANALYST_USERNAME
+        value: analyst
+      - key: AUTH_ANALYST_PASSWORD
+        value: analyst123
+      - key: AUTH_OPERATOR_USERNAME
+        value: operator
+      - key: AUTH_OPERATOR_PASSWORD
+        value: operator123
+      # These MUST be set in Render Dashboard after creation:
+      # - MONGODB_URI: Your MongoDB Atlas connection string
+      # - AUTH_ADMIN_PASSWORD: Your secure admin password
+      # - CORS_ORIGINS: Your frontend URL (https://honeyshield-frontend.onrender.com)
+
+  - type: static_site
+    name: honeyshield-frontend
+    staticPublishPath: frontend/dist
+    buildCommand: cd frontend && npm install && npm run build
+    
+    envVars:
+      - key: VITE_API_BASE_URL
+        value: https://honeyshield-backend.onrender.com

@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-surface-200;
+  }
+  body {
+    @apply min-h-screen;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-xl border bg-white p-6 shadow-sm;
+  }
+  .badge {
+    @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium;
+  }
+  .badge-low {
+    @apply bg-green-100 text-green-800;
+  }
+  .badge-medium {
+    @apply bg-amber-100 text-amber-800;
+  }
+  .badge-high {
+    @apply bg-red-100 text-red-800;
+  }
+  .badge-critical {
+    @apply bg-red-200 text-red-900;
+  }
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8' />
+  <meta name='viewport' content='width=device-width, initial-scale=1' />
+  <title>HoneyShield Report - Test Report</title>
+  <style>
+    :root {
+      --honey: #f2b705;
+      --slate: #141923;
+      --ink: #1f2937;
+      --muted: #6b7280;
+      --panel: #ffffff;
+      --bg: #f4f6f8;
+      --line: #e5e7eb;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, sans-serif; color: var(--ink); background: var(--bg); }
+    .shell { max-width: 1200px; margin: 0 auto; padding: 24px; }
+    .hero { background: linear-gradient(130deg, var(--slate), #27374d); color: #fff; border-radius: 16px; padding: 28px; position: relative; overflow: hidden; }
+    .hero::after { content: ''; position: absolute; width: 320px; height: 320px; right: -90px; top: -140px; background: radial-gradient(circle, rgba(242,183,5,0.45) 0%, rgba(242,183,5,0) 70%); }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 0.6px; text-transform: uppercase; }
+    .hex { width: 12px; height: 12px; border-radius: 3px; background: var(--honey); box-shadow: 18px 0 0 rgba(242,183,5,0.75), 36px 0 0 rgba(242,183,5,0.5); }
+    .title { margin: 14px 0 6px; font-size: 30px; line-height: 1.2; }
+    .meta { color: #d7dde5; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 20px; }
+    .card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 16px; }
+    .kpi-label { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.4px; }
+    .kpi-value { margin-top: 8px; font-size: 28px; font-weight: 700; color: var(--slate); }
+    .section { margin-top: 18px; }
+    h2 { margin: 0 0 10px; font-size: 18px; color: var(--slate); }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { text-align: left; border-bottom: 1px solid var(--line); padding: 8px 10px; vertical-align: top; }
+    th { background: #fafafa; color: #374151; text-transform: uppercase; font-size: 11px; letter-spacing: 0.4px; }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+    .foot { margin-top: 24px; color: var(--muted); font-size: 12px; text-align: center; }
+    @media (max-width: 980px) {
+      .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .split { grid-template-columns: 1fr; }
+      .title { font-size: 24px; }
+    }
+  </style>
+</head>
+<body>
+  <main class='shell'>
+    <section class='hero'>
+      <div class='brand'><span class='hex'></span> HoneyShield</div>
+      <h1 class='title'>Test Report</h1>
+      <div class='meta'>Report ID: 3b1161781f2846b19e7160d43c0a06fd | Type: Daily | Generated: 2026-04-03 10:24:16 UTC</div>
+      <div class='meta'>Window: 2026-04-03 00:00:00 UTC to 2026-04-03 10:24:16 UTC</div>
+    </section>
+
+    <section class='grid'>
+      <article class='card'><div class='kpi-label'>Total Attacks</div><div class='kpi-value'>0</div></article>
+      <article class='card'><div class='kpi-label'>Unique IPs</div><div class='kpi-value'>0</div></article>
+      <article class='card'><div class='kpi-label'>Countries</div><div class='kpi-value'>0</div></article>
+      <article class='card'><div class='kpi-label'>Active Services</div><div class='kpi-value'>0</div></article>
+    </section>
+
+    <section class='split section'>
+      <article class='card'><h2>Top Source IPs</h2><table><thead><tr><th>IP</th><th>Count</th></tr></thead><tbody><tr><td colspan='2'>No data available</td></tr></tbody></table></article>
+      <article class='card'><h2>Top Countries</h2><table><thead><tr><th>Country</th><th>Count</th></tr></thead><tbody><tr><td colspan='2'>No data available</td></tr></tbody></table></article>
+    </section>
+    <section class='split section'>
+      <article class='card'><h2>Top Services</h2><table><thead><tr><th>Service</th><th>Count</th></tr></thead><tbody><tr><td colspan='2'>No data available</td></tr></tbody></table></article>
+      <article class='card'><h2>Risk Distribution</h2><table><thead><tr><th>Risk</th><th>Count</th></tr></thead><tbody><tr><td colspan='2'>No data available</td></tr></tbody></table></article>
+    </section>
+    <section class='split section'>
+      <article class='card'><h2>Attack Categories</h2><table><thead><tr><th>Category</th><th>Count</th></tr></thead><tbody><tr><td colspan='2'>No data available</td></tr></tbody></table></article>
+      <article class='card'><h2>Anomaly Highlights</h2><table><thead><tr><th>Event</th><th>Source IP</th><th>Score</th></tr></thead><tbody><tr><td colspan='3'>No anomalies in selected window</td></tr></tbody></table></article>
+    </section>
+    <section class='split section'>
+      <article class='card'><h2>Daily Timeline</h2><table><thead><tr><th>Date</th><th>Events</th></tr></thead><tbody><tr><td colspan='2'>No timeline data available</td></tr></tbody></table></article>
+      <article class='card'><h2>Recent Attack Activity</h2><table><thead><tr><th>Event ID</th><th>Source IP</th><th>Type</th><th>Service</th><th>Timestamp</th></tr></thead><tbody><tr><td colspan='5'>No recent activity available</td></tr></tbody></table></article>
+    </section>
+
+    <div class='foot'>HoneyShield Intelligence Report | Generated automatically by the reporting engine</div>
+  </main>
+</body>
+</html>
