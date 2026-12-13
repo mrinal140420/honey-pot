@@ -42,7 +42,7 @@ def create_app() -> FastAPI:
     """Application factory used by Gunicorn and tests."""
     app = FastAPI(
         title="HoneyShield API",
-        description="Honeypot monitoring and analytics backend for SecureHub",
+        description="Honeypot monitoring and analytics backend for HoneyShield",
         version="1.0.0",
         lifespan=lifespan,
     )

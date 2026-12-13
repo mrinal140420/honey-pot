@@ -2,7 +2,7 @@
 
 **HoneyShield** is a production-grade, full-stack security platform that ingests events from [Cowrie](https://github.com/cowrie/cowrie) SSH/Telnet honeypots, applies machine-learning analytics, and presents a real-time SOC-style dashboard for security operations teams.
 
-Built as a module for **SecureHub**, it gives security analysts complete visibility into attacker behavior — from brute-force login attempts to post-exploitation command execution — with automated risk scoring, attack classification, anomaly detection, and behavior clustering.
+Designed as a standalone SOC analytics platform, **HoneyShield** gives security analysts complete visibility into attacker behavior — from brute-force login attempts to post-exploitation command execution — with automated risk scoring, attack classification, anomaly detection, and behavior clustering.
 
 ---
 
@@ -496,4 +496,4 @@ pytest tests/ -v
 
 ## License
 
-Internal use — SecureHub Platform.
+HoneyShield Platform.
